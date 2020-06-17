@@ -2,6 +2,7 @@
 * Open MSYS that comes with devkitPro, change to the directory the source code is in using Ex. "cd D:/MeleeRE/" 
 * Run "make" which will produce a main.dol and main.elf
 
+
 For Console (GC only, Nintendont not support due to LibOGC incompatibilities and Wii support requires disabling PAD functionality presently):
 
 You will need an SD card + adapter, as the file is becoming too large for a standard HomeBros launch.
@@ -10,6 +11,7 @@ You will need an SD card + adapter, as the file is becoming too large for a stan
 * Copy the HomeBros save file onto your memory card
 * Rename your "main.dol" that you created earlier to "boot.dol" and place it in the root of the SD card. Alternatively, you can use Swiss-GC and rename the DOL to "boot.dol" and use it for loading the FRAY DOL.
 * Open the Nametag screen on Super Smash Bros. Melee to trigger the loader
+
 
 For Dolphin:
 * Use Dolphin's "Extract DVD Filesystem" to a directory of your choice
